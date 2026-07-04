@@ -49,6 +49,9 @@ https://github.com/mansiy265-dotcom
 ---
 
 This project was created as part of Sprint 01 to demonstrate responsive web development skills using HTML and CSS.
-## Live Demo
+## Live Demo phase 1
+
+https://prodesk-it-landing-page-xi.vercel.app/
+## Live Demo phase 2
 
 https://prodesk-it-landing-page-xi.vercel.app/
