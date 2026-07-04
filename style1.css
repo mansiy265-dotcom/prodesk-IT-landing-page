@@ -68,6 +68,21 @@ body {
   color: #1e90ff;
   border-bottom: 3px solid #1e90ff;
 }
+.theme-btn{
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid #1e90ff;
+  padding: 8px 14px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: all .3s ease;
+}
+
+.theme-btn:hover{
+  background:#1e90ff;
+  transform: scale(1.08);
+}
 
 /* Hero */
 .hero{
@@ -142,8 +157,8 @@ body {
 }
 
 .btn:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 14px 30px rgba(30, 144, 255, 0.45);
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 18px 35px rgba(30, 144, 255, 0.45);
 }
 
 /* About */
@@ -198,6 +213,16 @@ body {
 
 .feature-box {
   text-align: center;
+  transition: all 0.3s ease;
+}
+
+.feature-box:hover {
+  transform: translateY(-8px);
+}
+
+.feature-box:hover .feature-icon {
+  background-color: #1e90ff;
+  color: #ffffff;
 }
 
 .feature-icon {
@@ -319,9 +344,9 @@ body {
   transition: 0.3s ease;
 }
 
-.service-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.18);
+.service-card:hover{
+    transform: translateY(-10px);
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
 }
 
 .icon {
@@ -396,9 +421,9 @@ body {
   background: linear-gradient(90deg, #1e90ff, #005bd1);
 }
 
-.contact-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+.contact-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
 }
 
 .contact-icon {
@@ -443,6 +468,49 @@ body {
   display: flex;
   gap: 25px;
   font-size: 22px;
+}
+/* Dark Theme */
+
+.dark-theme{
+  background:#0f172a;
+  color:#ffffff;
+}
+
+.dark-theme .about,
+.dark-theme .services,
+.dark-theme .contact{
+  background:#0f172a;
+}
+
+.dark-theme .about-text h2,
+.dark-theme .section-heading h2,
+.dark-theme .contact h2,
+.dark-theme .service-card h3,
+.dark-theme .contact-card h3,
+.dark-theme .feature-box h3{
+  color:#ffffff;
+}
+
+.dark-theme .about-text p,
+.dark-theme .service-card p,
+.dark-theme .contact-card p,
+.dark-theme .contact-text{
+  color:#cbd5e1;
+}
+
+.dark-theme .service-card,
+.dark-theme .contact-card{
+  background:#1e293b;
+}
+
+.dark-theme .feature-icon,
+.dark-theme .icon,
+.dark-theme .contact-icon{
+  background:#334155;
+}
+
+.dark-theme .footer{
+  background:#020617;
 }
 
 /* Tablet */
@@ -556,4 +624,5 @@ body {
     flex-direction: column;
     gap: 12px;
   }
+  
 }
